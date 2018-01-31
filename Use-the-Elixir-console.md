@@ -12,6 +12,9 @@ iex> DB.Factory.insert :user
 # You can also set properties directly, like:
 iex> DB.Factory.insert :user, %{reputation: 5000, email: "jougier@captainfact.io"}
 
+# You can do the same for most entities
+iex> DB.Factory.insert :comment
+
 # Remove all videos
 iex> DB.Repo.delete_all(DB.Schema.Video)
 ```
