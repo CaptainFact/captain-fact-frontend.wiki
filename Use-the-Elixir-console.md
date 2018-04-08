@@ -24,7 +24,7 @@ iex> DB.Repo.delete_all(DB.Schema.Video)
 # Insert 5 comments with 10 flags on each
 DB.Factory.insert_list(5, :comment) |> Enum.map(&DB.Factory.with_action/1) |> CaptainFact.TestUtils.flag_comments(10)
 # Update flags
-CaptainFact.Jobs.ModerationUpdater.update()
+CaptainFactJobs.ModerationUpdater.update()
 ```
 
 
